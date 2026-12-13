@@ -14,7 +14,11 @@ Tap a being, and a slip gives its name.
 Press and hold for the hand lens. It stays up when you let go; a tap outside it puts it away.
 Tap the seal in the corner for the field notes. Hold the seal a moment to go between gray and color.
 What turns up follows the real calendar of the north coast redwoods, in seventy-three seasons of five days.
-After a year, the field notes can play its year back.
+From its second day, the field notes can play its days so far, from the fall up to today; after a year, they can play its whole year back too.
+
+## New in 0.1.1
+
+- **Watch it so far.** From the log's second day, the field notes offer "Watch it so far": every day of this log from the fall up to today, played back in a few seconds. A tap stops it. After a year, "Watch its year again" joins it.
 
 ## New in 0.1.0
 
