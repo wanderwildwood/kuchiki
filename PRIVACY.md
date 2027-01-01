@@ -28,13 +28,7 @@ answer Log reads two things, the weather in a word (clear, fog, rain or snow) an
 stores neither. Sky's answer never says where you are. Without Sky, Log works out the
 weather on the phone from the redwood coast's own odds.
 
-If Birding, the bird-listening app made by the same developer, is on the phone, Log asks it each
-day which birds it heard today, and a few of those birds' redwood cousins call by the log that day.
-The question also stays inside the phone and tells Birding nothing about you. Of Birding's answer
-Log reads only the birds' scientific names (and their families), turns them into the few kinds of
-bird it has a call for, and stores nothing: not the names, not when or where they were heard.
-Without Birding, or until a Birding release answers Log, nothing changes. Android lets Log see
-whether Sky and Birding are installed and no other app.
+Android lets Log see whether Sky is installed and no other app.
 
 The field notes behind the seal hold three links. Each opens a web address in your browser, only
 when you press it: wanderthe.dev, the game's page there, and "Feed the llamas", a donation page

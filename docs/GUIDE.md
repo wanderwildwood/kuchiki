@@ -25,7 +25,6 @@ From its second day, the field notes can play its days so far, from the fall up 
 This is the first release.
 
 - **The wood has a sound,** made for it, nothing recorded: wind on windy days, beetles in the first months, the woodpecker in its season, and the fall's creaks, long tear and crash. It plays while the scene moves and settles with it. It follows the phone's ringer: silent only on full silent (vibrate still plays), and quiet in a call or while other audio plays. The side volume keys set its volume.
-- **The Birding link.** If Birding is on the phone (a version that shares today's birds), Log can hear the birds you saw: a few of the redwood's own cousins of those birds call by the log that day. Log reads only today's species names, on the phone, and sends them nowhere. Without Birding, or until a Birding release answers, nothing changes.
 - Rare days (an elk herd, a storm bough, the cameos) come on days chosen for each log, at most one a day.
 - The color and gray art in one APK.
 
@@ -43,10 +42,8 @@ The game's page: [wanderthe.dev/log](https://wanderthe.dev/log/)
 
 Something wrong, or something to say? [Open an issue](https://github.com/wanderwildwood/kuchiki/issues), or write to email@wanderthe.dev. What Log keeps and what it never sends: [PRIVACY.md](../PRIVACY.md).
 
-The download is free. If you'd like to pay something, pay what you want straight to [the llamas](https://square.link/u/AGu8oT10).
+If you'd like to pay something, pay what you want straight to [the llamas](https://square.link/u/AGu8oT10).
 
-## License
-
-Log (its program, pictures and sounds) is shared under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may share it freely, as it is, with credit, and not for money. You may not change it, or share anything made from it. See [LICENSE](../LICENSE); what else is in it is in [CREDITS.md](../CREDITS.md).
+© 2026 wander wildwood. What else is in it is in [CREDITS.md](../CREDITS.md).
 
 This repository holds the releases only.

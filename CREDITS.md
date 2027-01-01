@@ -1,6 +1,6 @@
 # Credits and licenses
 
-Log's program, pictures and sounds are its own, shared under CC BY-NC-ND 4.0 (see LICENSE). What
+Log's program, pictures and sounds are its own, © 2026 wander wildwood. What
 else is in it, or went into making it:
 
 ## In the game
@@ -23,5 +23,4 @@ file is in the game.
 
 ## Sounds
 
-Every sound in the game was made for it, by program, from nothing recorded. The table that turns a bird
-Birding heard into its redwood cousin (cousins.txt) is a copy of Wander's own, by the same developer.
+Every sound in the game was made for it, by program, from nothing recorded.
